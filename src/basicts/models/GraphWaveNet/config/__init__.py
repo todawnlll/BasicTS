@@ -1,0 +1,1 @@
+from .graphWaveNet_config import GraphWaveNetConfig
